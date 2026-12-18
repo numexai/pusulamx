@@ -8,11 +8,13 @@
 
 *İşletmenizin pusulası — net, hızlı, bulutta.*
 
-**Esnaf ve KOBİ'ler için ön muhasebe, hızlı satış (POS), e-Fatura, stok ve pazaryeri entegrasyonu — içinde Numex AI.**
+**Esnaf ve KOBİ'ler için hızlı satış (POS), saha satış, e-ticaret / pazaryeri, e-Fatura, stok ve ön muhasebe — içinde Numex AI.**
 
 [![Web](https://img.shields.io/badge/pusulamx.com-00C9A7?style=for-the-badge)](https://pusulamx.com)
-[![Deneme](https://img.shields.io/badge/7_gün-ücretsiz_dene-C9A237?style=for-the-badge)](https://pusulamx.com)
-[![Sürüm](https://img.shields.io/badge/sürüm-v2.4.22-0A1628?style=for-the-badge)](https://pusulamx.com)
+[![Deneme](https://img.shields.io/badge/15_gün-ücretsiz_dene-C9A237?style=for-the-badge)](https://pusulamx.com)
+[![Google Play](https://img.shields.io/badge/Google_Play-indir-0A1628?style=for-the-badge)](https://play.google.com/store/apps/details?id=com.pusulam.mobil)
+[![App Store](https://img.shields.io/badge/App_Store-Pusulam_X-0A1628?style=for-the-badge)](https://apps.apple.com/tr/app/pusulam-x/id6840215968)
+[![Sürüm notları](https://img.shields.io/badge/sürüm-notları-0A1628?style=for-the-badge)](https://www.pusulamx.com/versiyonlar)
 
 </div>
 
@@ -22,7 +24,7 @@
 > e-fatura kesin ve tüm stoklarınızı saniyeler içinde takip edin.*
 
 **Karmaşık bir ERP değil; günlük işi hızlandıran, anlaşılır ön muhasebe.**
-✅ 7 gün ücretsiz · ✅ Kredi kartı gerekmez · ✅ Anında kurulum · ✅ Demo ile incele
+✅ 15 gün ücretsiz · ✅ Kredi kartı gerekmez · ✅ Android ve iPhone uygulaması · ✅ Demo ile incele
 
 "Pusulam", işletmenin rotasını güvenle bulmasını sağlayan rehberliği; isimdeki **X** ise katlanarak
 büyümeyi ve insan ile yapay zekânın çarpan etkisini temsil eder. Pusulam, [Numex AI](https://numexai.com.tr)
@@ -48,9 +50,11 @@ ikisine de uygun; aynı stok, iki satış kanalı.
 | Gelir-gider, cari, stok, kasa, banka, çek-senet, raporlar | Resmi beyanname |
 | Satış/alış faturası, teklif, PDF; e-Fatura/e-Arşiv (entegratör API ile) | e-Defter |
 | POS, pazaryeri entegrasyonları, basit bordro/avans kaydı | Maliye işlemleri, SGK/e-bordro |
+| Sevk irsaliyesi (kâğıt / PDF) | e-İrsaliye gönderimi (henüz yok) |
+| Luca'ya aktarım Excel'i, Ba-Bs listesi | Yazarkasa (ÖKC) bağlantısı |
 
-Resmi işlemler için mali müşavirinizle çalışmaya devam edersiniz; Pusulam'daki **Muhasebeci Ağı**
-bu iş birliğini kolaylaştırır.
+Resmi işlemler için mali müşavirinizle çalışmaya devam edersiniz; Pusulam'daki **Muhasebecim**
+sayfasından müşavirinizi davet edersiniz; kayıtları salt okunur görür, [Luca'ya aktarım dosyasını](https://www.pusulamx.com/fiyatlar) kendisi indirir.
 
 > 💡 **Demo hesabıyla incele:** Hiç veri girmeden örnek bir işletme üzerinde uygulamayı hemen dene.
 
@@ -59,7 +63,7 @@ bu iş birliğini kolaylaştırır.
 **PusulamX, [Numex AI](https://numexai.com.tr) ekibi tarafından kurulmuştur.** Pusulam,
 **Mehmet Ali Ceylan'ın 6 yıllık vizyoner projesi** olarak doğdu ve **Aralık 2024**'te ilk commit'iyle
 (v0.0.1) Numex AI mühendislik ekibi tarafından hayata geçirildi: ilk sürüm taslağı, veri mimarisi ve
-uygulama şablonu. O günden bu yana **243 güncelleme** ile bugünkü v2.4.22'ye ulaştı. İsimdeki **X**, ana
+uygulama şablonu. O günden bu yana düzenli güncelleniyor; bütün sürümler [sürüm notlarında](https://www.pusulamx.com/versiyonlar). İsimdeki **X**, ana
 şirket Numex AI'ın felsefesinden gelir: katlanarak büyüme ve insan ile yapay zekânın çarpan etkisi.
 *Amaç işletmenizi sadece yönetmek değil, "X" çarpanıyla büyütmek.*
 
@@ -100,39 +104,42 @@ Satış/alış faturası ve teklif; **belge önizleme**den tek tıkla **Yazdır 
 gönder. Fatura üzerinde işletme logosu ve bilgileri, müşteri, kalem kalem KDV, ara toplam, genel
 toplam, **ödeme durumu** (ör. açık hesap / veresiye) ve not. Altta **IBAN ve ödeme QR kodu** —
 müşteri telefonuyla okutup öder. İade/değişim notu gibi alt bilgi metinleri özelleştirilebilir.
-e-Fatura / e-Arşiv için entegratör API (Nilvera) kullanılır.
+e-Fatura / e-Arşiv, GİB onaylı özel entegratör üzerinden gönderilir.
 
 <img src="gorseller/fatura.png" alt="Pusulam fatura önizleme" width="520">
 
-### 📤 e-Fatura / e-Arşiv / e-İrsaliye
-Entegratör API (Nilvera) üzerinden fatura gönderimi, ön muhasebe kapsamında:
-- **Giden faturalar**, **gelen kutusu** ve **e-İrsaliye** sekmeleri
+### 📤 e-Fatura / e-Arşiv
+GİB onaylı özel entegratör üzerinden fatura gönderimi (iki pakette de var). *e-İrsaliye gönderimi henüz yoktur; kâğıt / PDF irsaliye hazırlanır.*
+- **Giden faturalar** ve **gelen kutusu**; gelen fatura alış kaydına çevrilir
 - **Gönderilmeyi bekleyen satışlar:** kesilmemiş satış faturaları listelenir, **tek tıkla GİB'e gönderilir**;
   müşteri VKN'si eksikse uyarır, belge türü (e-Fatura / e-Arşiv) otomatik seçilir
 - Gönderilmiş faturalar ETTN ve **GİB durumu** ile; durumlar tek tıkla yenilenir
-- **Canlı gönderim hazırlığı** kontrol listesi: sağlayıcı seçili · API anahtarı tanımlı · gönderici VKN
-  tanımlı · test modu kapalı. Varsayılan sandbox'ta güvenle denersiniz, hazır olunca canlıya geçersiniz.
+- Başvuru programın içinden yapılır; entegratör hesabını ekibimiz açar, anahtar girmeniz gerekmez
 
 ![Pusulam e-Fatura](gorseller/e-fatura.png)
 
-### 🤖 Numex AI — işletme asistanı *(beta)*
+### 🤖 Numex AI — işletme asistanı
 *"İşletmenizin akıllı muhasebe asistanı · yalnızca sizin verinizi bilir."*
 - *"Kritik stoktaki ürünler hangileri?"*
 - *"Bu ayki satış durumum nasıl?"*
 - *"Kasa ve banka bakiyelerim ne kadar?"*
 - *"Yeni ürün ekle: Kedi Maması 10 kg, satış 450 TL, stok 20"* → sohbetle ürün ekleme
+- *"Ahmet Usta 500 TL getirdi"* → tahsilat kartı çıkar, siz onaylayınca işlenir
 
-### 🛒 E-Ticaret — pazaryeri entegrasyonları
-Ürün, sipariş ve kategori eşleştirme; siparişleri satışa aktarma, ürünleri yerel stoğa bağlama.
+Hiçbir kayıt onaysız yapılmaz. Kurumsal'da sınırsız, Profesyonel'de ilk 3 ay hediye. [Ayrıntı](https://www.pusulamx.com/ozellikler)
+
+### 🛒 E-Ticaret — pazaryeri entegrasyonları *(Kurumsal paket)*
+Siparişler saatte bir kendiliğinden gelir; satışa aktarılınca dükkânla aynı stoktan düşer. Kargo takip numarası girilir, faturası kesilir.
 
 | Kanal | Durum |
 |---|---|
-| **Trendyol** | Canlı API — sipariş çekme, stok/fiyat gönderme, kategori ağacı, durum bildirimi |
-| **Hepsiburada** | Canlı API — sipariş, ürün ve kategori eşleştirme |
-| **N11** | Canlı API — sipariş ve ürün senkronu |
-| **Amazon TR** | Canlı API — SP-API sipariş ve envanter |
-| **WooCommerce** | Canlı API — WordPress mağazası |
-| PTT AVM · Çiçeksepeti · Pazarama · Idefix | Yakında (şimdilik demo veri) |
+| [**Trendyol**](https://www.pusulamx.com/e-ticaret-programi) | Sipariş, kendiliğinden stok gönderimi, ilan yayınlama, fatura yükleme ve otomatik faturalama, kargo |
+| [**Hepsiburada**](https://www.pusulamx.com/e-ticaret-programi) | Sipariş, ilan eşleştirme, satışa aktarma, kargo numarası |
+| [**N11**](https://www.pusulamx.com/e-ticaret-programi) | Sipariş, ilan eşleştirme, satışa aktarma, kargo numarası |
+| **Amazon TR** | Sipariş ve envanter |
+| **WooCommerce · Shopify · IdeaSoft · Ticimax** | Kendi web mağazanızın siparişleri |
+
+Hazır mağazanız yoksa [**Web Sitem**](https://www.pusulamx.com/ozellikler) ile ürünlerinizden sipariş sitesi açılır (sitede ödeme alınmaz).
 
 ### 📦 Ürünler ve stok
 Ürün/hizmet kartları (alış, satış, kâr, stok), marka & kategori yönetimi, kataloglar;
@@ -162,7 +169,7 @@ geçen, tamamlanan, karşılıksız** durumları. Bankaya ver, ciro et, tahsil e
 Aylık ciro, masraf, alış ve tahmini net kâr kartları; son 6 ayın **satış / alış / masraf** grafiği ve
 **masraf dağılımı** (kira, vergi, enerji, pazarlama, lojistik…). Rapor sekmeleri:
 **Genel · Kâr / Zarar · Nakit Akışı · KDV Takibi · Kârlılık · Kasa Gün Sonu · Çek & Senet ·
-Yaşlandırma · Borç / Alacak · POS Satış · En Çok Satan.** Tüm işlemler ve raporlar **CSV** olarak indirilir.
+Yaşlandırma · Borç / Alacak · POS Satış · En Çok Satan.** Raporlar **Excel** ve **PDF** olarak indirilir.
 
 ### 👥 Çalışanlar & Ekip
 - **Çalışanlar (bordro & avans):** Her çalışan için maaş, verilen avans ve ödenen tutar; tek tıkla
@@ -171,8 +178,8 @@ Yaşlandırma · Borç / Alacak · POS Satış · En Çok Satan.** Tüm işlemle
   her hareket [Hareket Günlüğü](#-hareket-günlüğü--kim-ne-zaman-ne-yaptı)'ne yazılır.
 
 ### 🗂️ Ve daha fazlası
-Alışlar · Satışlar · **e-Fatura** (Nilvera entegrasyonu) · Şubeler · Müşteriler · Tedarikçiler · Teklifler · Hesaplar ·
-Banka Ekstresi · **Kampanya** (e-posta / WhatsApp) · Hatırlatmalar · Raporlar · Ajanda · Çalışanlar & Ekip · **Muhasebeci Ağı**
+Alışlar · Satışlar · **e-Fatura** · Şubeler (ek şube alınabilir) · Müşteriler · Tedarikçiler · Teklifler · Hesaplar ·
+Banka Ekstresi · **Kampanya** (e-posta / WhatsApp) · Hatırlatmalar · Raporlar · Ajanda · Çalışanlar & Ekip · **Muhasebecim** · Terazi bağlantısı (Toledo, DIGI, CAS) · İnternet kesilince satışa devam
 
 ### ⚙️ Ayarlar ve kurulum
 **Kolay Kurulum** sihirbazı işletme, müşteri, ürün ve ilk satış adımlarında yol gösterir; istediğin
@@ -190,10 +197,10 @@ Ekip çalışan işletmelerde şeffaflık ve denetim için.
 <img src="gorseller/hareket-gunlugu.png" alt="Pusulam hareket günlüğü" width="620">
 
 ### 🚀 Sürekli gelişen bir ürün
-**19 ayda 243 güncelleme.** Sürüm geçmişi herkese açık: Canlı izleme, güvenlik, e-Fatura, marketplace,
+Sürüm geçmişi herkese açık: Canlı izleme, güvenlik, e-Fatura, marketplace,
 finans, yapay zekâ, şubeler, cari, stok, fatura ve kimlik doğrulama başlıklarında tüm değişiklikler.
 
-Örnek — **v2.4.12 · Hızlı Satış (POS) büyük güncelleme ve oturum kararlılığı:**
+Hızlı satışa gelenlerden örnekler:
 - Barkod ve ürün arama tek kutuda (favoriler önce, barkod okut → ENTER)
 - *"Toplamı sabitle"*: genel toplamı elle yaz, indirim otomatik hesaplansın
 - Dokunmatik numpad, tartılı ürün barkodu (kg/gram), bilinmeyen barkodda hızlı stoksuz satış
@@ -202,7 +209,7 @@ finans, yapay zekâ, şubeler, cari, stok, fatura ve kimlik doğrulama başlıkl
 
 ![Pusulam sürüm geçmişi](gorseller/surum-gecmisi.png)
 
-👉 [pusulamx.com/versiyonlar](https://pusulamx.com/versiyonlar)
+👉 [pusulamx.com/versiyonlar](https://www.pusulamx.com/versiyonlar)
 
 ### 🟢 Açık durum sayfası
 Pusulam'ın sağlığı herkese açık: **uygulama API'si, PostgreSQL veritabanı, e-posta, e-Fatura ve
@@ -214,24 +221,38 @@ günün kesintisiz hizmet göstergesi tek sayfada.
 👉 [pusulamx.com/durum](https://pusulamx.com/durum)
 
 ### 🎓 Pusulam Akademi — *"İşletmenizi 30 dakikada öğrenin"*
-**16 ders · 2 satış kanalı · 3 öğrenme yolu:** Mağaza/perakende yolu, Toptan/bayi yolu ve Tam paket.
+**3 öğrenme yolu:** Mağaza/perakende yolu, Toptan/bayi yolu ve Tam paket.
 Kısa dersler, klavye kısayolları; ilk kurulum 10 dakikada (firma bilgisi, KDV, kasa hesabı, ilk ürün).
 
-### 📱 Telefonda da
-Uygulama mağazası gerekmez: tarayıcıdan **ana ekrana ekleyin** (PWA).
-Android Chrome: Menü → Ana ekrana ekle · iPhone Safari: Paylaş → Ana Ekrana Ekle.
+### 📱 Telefon uygulaması ve saha satış
+Pusulam'ın uygulaması mağazalarda yayındadır: **[Google Play](https://play.google.com/store/apps/details?id=com.pusulam.mobil)** · **[App Store — Pusulam X](https://apps.apple.com/tr/app/pusulam-x/id6840215968)**.
+Bilgisayardaki hesapla aynı veriyi kullanır, ayrıca ücretli değildir. Telefon şu görevlerden birini üstlenir: hızlı satış,
+el terminali, [saha satış / plasiyer](https://www.pusulamx.com/saha-satis-programi) (araç stoğu, rota, tahsilat, gün sonu — Kurumsal paket), patron ekranı, e-ticaret siparişleri.
+
+### 🏪 Esnaf Merkezi — ücretsiz
+Üyelik gerekmez: [esnaf gündemi](https://www.pusulamx.com/esnaf/gundem/) (Resmî Gazete ve SGK haberleri), [vergi ve SGK takvimi](https://www.pusulamx.com/esnaf/takvim/),
+[güncel rakamlar](https://www.pusulamx.com/esnaf/rakamlar/) ve [hesap araçları](https://www.pusulamx.com/esnaf/araclar/).
+
+## 💳 Paketler
+
+| Paket | Aylık (KDV dahil) | Kimler için |
+|---|---|---|
+| **Profesyonel** | ₺599 | Tek mağaza ve küçük ekipler: 5 kullanıcı, 1 şube |
+| **Kurumsal** | ₺998 | Çok şubeli ve zincir mağazalar, pazaryerinde satanlar, saha ekipleri: 25 kullanıcı, 3 şube |
+
+Yıllık ödemede %15 indirim · ek şube aylık ₺149 · güncel fiyat: [pusulamx.com/fiyatlar](https://www.pusulamx.com/fiyatlar)
 
 ## ❓ Sık sorulan sorular
 
 **e-Fatura gerçekten GİB'e gidiyor mu?**
-Varsayılan kurulum güvenli bir sandbox (test) simülasyonudur. Canlı gönderim için Nilvera
-anahtarınızı *Yönetim Paneli → Entegrasyonlar*'dan girersiniz.
+Evet. Ayarlar › e-Fatura'dan başvurursunuz; hesabınız canlıya geçene kadar kesilen faturalar deneme sayılır ve GİB'e gitmez.
+Canlıya geçince e-Fatura / e-Arşiv gerçekten gönderilir.
 
 **Şube verisi nasıl ayrılır?**
 Üst bardan aktif şube seçilir; ürün, cari ve belgeler o şubeye etiketlenir ve listelerde filtrelenir.
 
 **Mobil uygulama var mı?**
-Tarayıcıdan ana ekrana eklenen PWA olarak çalışır (Akademi'de adım adım anlatılır).
+Evet. Android uygulaması [Google Play](https://play.google.com/store/apps/details?id=com.pusulam.mobil)'de, iPhone uygulaması App Store'da [Pusulam X](https://apps.apple.com/tr/app/pusulam-x/id6840215968) adıyla yayındadır.
 
 **Kampanya e-posta / WhatsApp ile nasıl gider?**
 E-posta için Ayarlar'da SMTP bilgilerini girersiniz. WhatsApp'ta müşterinin telefonuna sohbet açılır;
@@ -249,7 +270,7 @@ Hesabı açtıktan sonra ilk faturanıza kadar yaklaşık **15 dakika**:
 
 | # | Adım | Nerede? |
 |:-:|---|---|
-| 1 | **Kayıt olun** veya **demo ile inceleyin** (demo hesabı örnek verilerle dolu) | Giriş ekranı · [pusulamx.com](https://pusulamx.com) — 7 gün ücretsiz, kart gerekmez |
+| 1 | **Kayıt olun** veya **demo ile inceleyin** (demo hesabı örnek verilerle dolu) | Giriş ekranı · [pusulamx.com](https://pusulamx.com) — 15 gün ücretsiz, kart gerekmez |
 | 2 | İşletme bilgilerini girin: ad, vergi no, adres, telefon, logo | Sağ üst profil → Ayarlar |
 | 3 | En az bir **kasa veya banka hesabı** tanımlayın | Hesaplar |
 | 4 | İlk **müşterinizi** ekleyin | Müşteriler → + Yeni |
@@ -257,15 +278,14 @@ Hesabı açtıktan sonra ilk faturanıza kadar yaklaşık **15 dakika**:
 | 6 | İlk **satış / faturanızı** kesin: kâğıt, e-Fatura veya e-Arşiv | Satışlar → + Yeni |
 | 7 | **Yazdırın, PDF kaydedin** veya e-postayla gönderin | Belge önizleme |
 
-> e-Fatura göndermek için Yardım Merkezi'ndeki **e-Fatura Kurulumu (Nilvera API)** adımlarını
-> tamamlarsınız. Kâğıt fatura ve yazdırma/PDF için ek kurulum gerekmez.
+> e-Fatura göndermek için Ayarlar › e-Fatura'dan başvurursunuz. Kâğıt fatura ve yazdırma/PDF için ek kurulum gerekmez.
 
 Adım adım videolu anlatım için uygulamadaki **Akademi**'ye (*İlk kurulum: 10 dakikada hazır*) bakın.
 
 ## 📬 İletişim
 
 - 📧 **destek@pusulamx.com**
-- 📞 **0216 311 53 58** · WhatsApp hattı sitede
+- 📞 **0850 307 23 58** · WhatsApp **+90 542 101 38 32**
 - 🏢 Numex Bilişim Teknolojileri · İstanbul
 
 Sitede ayrıca: Özellikler · Sektörler · Fiyatlar · Blog · Yardım Merkezi · Veri Güvenliği · Gizlilik ·
