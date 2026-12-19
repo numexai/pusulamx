@@ -129,13 +129,13 @@ GİB onaylı özel entegratör üzerinden fatura gönderimi (iki pakette de var)
 Hiçbir kayıt onaysız yapılmaz. Kurumsal'da sınırsız, Profesyonel'de ilk 3 ay hediye. [Ayrıntı](https://www.pusulamx.com/yapay-zeka-asistani)
 
 ### 🛒 E-Ticaret — pazaryeri entegrasyonları *(Kurumsal paket)*
-Siparişler saatte bir kendiliğinden gelir; satışa aktarılınca dükkânla aynı stoktan düşer. Kargo takip numarası girilir, faturası kesilir.
+Siparişler saatte bir kendiliğinden gelir; satışa aktarılınca dükkânla aynı stoktan düşer. Faturası kesilir. Stok göndermeyi kullanıcı açarsa adet saatte bir pazaryerine gider (kapalı gelir, fiyat gönderilmez).
 
 | Kanal | Durum |
 |---|---|
-| [**Trendyol**](https://www.pusulamx.com/trendyol-entegrasyonu) | Sipariş, kendiliğinden stok gönderimi, ilan yayınlama, fatura yükleme ve otomatik faturalama, kargo |
-| [**Hepsiburada**](https://www.pusulamx.com/hepsiburada-entegrasyonu) | Sipariş, ilan eşleştirme, satışa aktarma, kargo numarası |
-| [**N11**](https://www.pusulamx.com/n11-entegrasyonu) | Sipariş, ilan eşleştirme, satışa aktarma, kargo numarası |
+| [**Trendyol**](https://www.pusulamx.com/trendyol-entegrasyonu) | Sipariş, isteğe bağlı otomatik stok gönderimi, ilan yayınlama, fatura yükleme ve otomatik faturalama, kargo |
+| [**Hepsiburada**](https://www.pusulamx.com/hepsiburada-entegrasyonu) | Sipariş, ilan eşleştirme, satışa aktarma, isteğe bağlı otomatik stok gönderimi |
+| [**N11**](https://www.pusulamx.com/n11-entegrasyonu) | Sipariş, ilan eşleştirme, satışa aktarma, isteğe bağlı otomatik stok gönderimi |
 | **Amazon TR** | Sipariş ve envanter |
 | **WooCommerce · Shopify · IdeaSoft · Ticimax** | Kendi web mağazanızın siparişleri |
 
